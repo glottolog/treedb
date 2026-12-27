@@ -48,13 +48,13 @@ Quickstart
 
 Install ``treedb`` (and dependencies):
 
-.. code:: bash
+.. code:: shell
 
     $ pip install treedb
 
 Clone the Glottolog `master repo`_ :
 
-.. code:: bash
+.. code:: shell
 
     $ git clone https://github.com/glottolog/glottolog.git
 
@@ -65,7 +65,7 @@ path.
 Load ``./glottolog/languoids/tree/**/md.ini`` into an in-memory ``sqlite3`` database.
 Write the denormalized example query into ``treedb.query.csv``:
 
-.. code:: bash
+.. code:: shell
 
     $ python -c "import treedb; treedb.load(); treedb.write_csv()"
 
@@ -75,7 +75,7 @@ Usage from Python
 
 Start a Python shell:
 
-.. code:: bash
+.. code:: shell
 
     $ python
 
